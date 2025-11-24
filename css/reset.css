@@ -1,0 +1,90 @@
+:root {
+  font-size: 62.5%;
+  --color-main: #8122fe;
+  --color-main: #7f22fe;
+  --color-main: #8021fe;
+  --color-main-text: #7f22fe;
+  --color-main-text: #7008e7;
+  --color-main: #432dd7;
+  --color-main-activ: #7c3aed;
+  --color-main-whigt: #fff;
+  --color-main-hover: #8220fd;
+  --color-black: #101828;
+  --color-gray: #364153;
+  --color-gray-secand: #4a5565;
+  --color-gray-link: #314158;
+  --color-blue: #4f39f6;
+  --color-blue-hover: #432dd7;
+
+  --color-red: #e7000b;
+  --color-light-blue: #155dfc;
+  --color-banfage: #ad46ff;
+  --main-gradient-home: linear-gradient(150deg, #8022fe, #f89700);
+  --secand-gradient: linear-gradient(150deg, #8022fe, #9810fb);
+  --secand-gradient-hover: linear-gradient(150deg, #7108e7, #8200db);
+
+  --secand-gradient-section: linear-gradient(150deg, #4d169a, #5a168b);
+  --secand-gradient-footer: linear-gradient(150deg, #4d179a, #59168b);
+
+  --primary-gradient: linear-gradient(150deg, #030303, #2d2d2d);
+  --primary-gradient: linear-gradient(150deg, #2158f7, #3f39df);
+  --border: 1px solid #e5e7eb;
+
+  --font-weight-bold: bold;
+  --font-weight-bolder: bolder;
+  --font-weight-9: 900;
+  --font-weight-8: 800;
+  --font-weight-7: 700;
+  --font-weight-6: 600;
+  --font-weight-5: 500;
+  --font-weight-4: 400;
+  --border-radius: 20px;
+  --transition-timing: 0.3s;
+  --box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+html {
+  overflow-x: hidden;
+}
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+::selection {
+  background-color: #a684ff;
+  color: #fff;
+}
+a {
+  color: inherit;
+  display: inline-block;
+  text-decoration: none;
+}
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  border: 0;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 50px;
+}
+body {
+  font-size: 1.6rem;
+  line-height: 1.5;
+  font-family: "Exo", sans-serif;
+}
